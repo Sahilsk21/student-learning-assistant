@@ -436,58 +436,75 @@ Day 2: Complete M102 (15 min remaining)
 ```
 
 ### "What should I study this week?"
-📊 Your Situation — Arjun, here are your weak topics in priority order:
+```
+📊 Your Situation
+Arjun, here are your weak topics in priority order:
+• Algebra (Mathematics: 52%) — lowest score, foundational topic
+• Quadratic Equations (Mathematics: 52%) — builds on Algebra
+• Light - Reflection and Refraction (Science: 63%)
+You have no urgent tests right now, so we can focus on strengthening
+your foundational understanding.
 
-Algebra (Mathematics: 52%) — lowest score, foundational topic
-Quadratic Equations (Mathematics: 52%) — builds on Algebra
-Light - Reflection and Refraction (Science: 63%) You have no urgent tests right now, so we can focus on strengthening your foundational understanding.
-🎯 Recommendation — To make the most of your week, you should prioritise Algebra first. Here's why:
+🎯 Recommendation
+Prioritise Algebra first. Here's why:
+1. It's currently your lowest-scoring topic in Mathematics (52%).
+2. Algebra is foundational; mastering it will significantly help with
+   Quadratic Equations, your second weak topic.
+3. Since there are no urgent tests, this is the perfect time to build
+   a strong base.
 
-It's currently your lowest-scoring topic in Mathematics (52%).
-Algebra is a foundational topic; mastering it will significantly help you with Quadratic Equations, your second weak topic.
-Since there are no urgent tests, this is the perfect time to build a strong base.
-📚 Study Resources — For Algebra, I recommend the following materials:
+📚 Study Resources
+• M101: Algebra Basics Revision Notes — 45 min (Notes)
+  Comprehensive revision covering algebraic expressions, variables,
+  constants, and basic operations.
+• M102: Algebra Practice Problems Set — 60 min (Practice)
+  Curated set of 50 problems on algebraic simplification and substitution.
 
-Algebra Basics Revision Notes (M101) — Comprehensive revision notes covering algebraic expressions, variables, constants, and basic operations — 45 min
-Algebra Practice Problems Set (M102) — Curated set of 50 practice problems on algebraic simplification and substitution — 60 min
-⏰ Timeline — With 90 minutes of study time available per day, here's a plan for your week:
+⏰ Timeline (90 min/day)
+Day 1: M101 (45 min) + start M102 (45 min)
+Day 2: Complete M102 (15 min) + M103 Quadratic Equations Video (30 min)
+       + start M104 Solved Examples (45 min)
+Day 3: Complete M104 (40 min) + review difficult problems (50 min)
+Day 4: Light - Reflection and Refraction (90 min)
+Day 5: Light - Reflection and Refraction (90 min)
+Day 6–7: Review all topics + mixed practice (90 min each day)
 
-Day 1:
-Algebra Basics Revision Notes (M101) — 45 min
-Start Algebra Practice Problems Set (M102) — 45 min
-Day 2:
-Complete Algebra Practice Problems Set (M102) — 15 min (remaining)
-Begin Quadratic Equations Concept Video (M103) — 30 min
-Start Quadratic Equations Solved Examples (M104) — 45 min
-Day 3:
-Complete Quadratic Equations Solved Examples (M104) — 40 min (remaining)
-Review any difficult Algebra or Quadratic Equation problems — 50 min
-Day 4:
-Light - Reflection and Refraction (find relevant materials) — 90 min
-Day 5:
-Light - Reflection and Refraction (find relevant materials) — 90 min
-Day 6 & 7:
-Review all topics covered this week and practice mixed problems — 90 min each day
+🔧 Tools used: get_weak_topics, get_upcoming_tests, recommend_study_material, get_study_plan
+```
 
 ### "Which topic should I prioritize first?"
-📊 Your Situation — Arjun, here are your weak topics in priority order:
+```
+📊 Your Situation
+Arjun, here are your weak topics in priority order:
+• Algebra (Mathematics: 52%) — lowest score, foundational topic
+• Quadratic Equations (Mathematics: 52%) — builds on Algebra
+• Light - Reflection and Refraction (Science: 63%)
+You have no urgent tests right now, so focusing on foundational
+improvement is key.
 
-Algebra (Mathematics: 52%) — lowest score, foundational topic
-Quadratic Equations (Mathematics: 52%) — builds on Algebra
-Light - Reflection and Refraction (Science: 63%) You have no urgent tests right now, so focusing on foundational improvement is key.
-🎯 Recommendation — Your #1 priority is Algebra. Here's why:
+🎯 Recommendation
+Your #1 priority is Algebra. Here's why:
+1. It has the lowest score (52%) in Mathematics — critical area.
+2. Algebra is foundational for Quadratic Equations, your second
+   weakest area. Mastering it will significantly help you improve
+   in Quadratic Equations.
+3. Starting with Algebra provides a strong base for other
+   mathematical concepts.
 
-It has the lowest score (52%) in Mathematics, making it a critical area for improvement.
-Algebra is a foundational topic for Quadratic Equations, your second weakest area. Mastering Algebra will significantly help you understand and improve in Quadratic Equations.
-Starting with Algebra will provide a strong base for other mathematical concepts.
-📚 Study Resources — For Algebra:
+📚 Study Resources
+• M101: Algebra Basics Revision Notes — 45 min (Notes)
+  Comprehensive revision covering algebraic expressions, variables,
+  constants, and basic operations.
+• M102: Algebra Practice Problems Set — 60 min (Practice)
+  Curated set of 50 problems on algebraic simplification and substitution.
 
-Algebra Basics Revision Notes (M101) — Comprehensive revision notes covering algebraic expressions, variables, constants, and basic operations — 45 min
-Algebra Practice Problems Set (M102) — Curated set of 50 practice problems on algebraic simplification and substitution — 60 min
-⏰ Timeline — With your 90 minutes of study time per day:
+⏰ Timeline (90 min/day)
+Day 1: M101 (45 min) + start M102 (45 min)
+Day 2: Complete M102 (15 min) + move on to Quadratic Equations
 
-Day 1: Review Algebra Basics Revision Notes (M101) (45 min) and begin Algebra Practice Problems Set (M102) (45 min).
-Day 2: Complete the remaining Algebra Practice Problems Set (M102) (15 min) and then move on to reviewing Quadratic Equations.
+🔧 Tools used: get_weak_topics, get_upcoming_tests, recommend_study_material
+```
+
 ---
 
 ## ⚙️ Configuration Reference
