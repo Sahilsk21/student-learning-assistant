@@ -1,0 +1,41 @@
+# ============================================================
+# Student Learning Assistant — Runtime Dependencies
+# ============================================================
+# Install with:
+#   pip install -r requirements.txt
+#
+# For development/testing, also install:
+#   pip install -r requirements-dev.txt
+#
+# NOTE: faiss-cpu requires pre-built wheels. Use:
+#   pip install --only-binary=:all: faiss-cpu numpy
+# ============================================================
+
+# ── Web Framework ─────────────────────────────────────────
+fastapi>=0.115            # FastAPI REST API framework
+uvicorn[standard]>=0.30   # ASGI server to run FastAPI
+
+# ── Data Validation & Settings ────────────────────────────
+pydantic>=2.7             # Data models and validation
+pydantic-settings>=2.3    # Load settings from .env file
+
+# ── Google Gemini SDK ─────────────────────────────────────
+# Used for: LLM chat, function calling, and text embeddings
+google-genai>=1.0
+
+# ── Vector Search ─────────────────────────────────────────
+# FAISS: fast in-memory similarity search (no server needed)
+faiss-cpu>=1.8            # CPU-only build (GPU not required)
+numpy>=1.26               # Required by FAISS
+
+# ── HTTP Client ───────────────────────────────────────────
+httpx>=0.27               # Async HTTP client (also used by FastAPI TestClient)
+
+# ── Structured Logging ────────────────────────────────────
+structlog>=24.0           # JSON/console structured logging
+
+# ── Environment Variables ─────────────────────────────────
+python-dotenv>=1.0        # Load GEMINI_API_KEY from .env file
+
+# ── Streamlit UI (optional — only needed for the chat UI) ─
+streamlit>=1.35           # Web-based chat interface (scripts/streamlit_app.py)

@@ -1,0 +1,84 @@
+{
+  "materials": [
+    {
+      "material_id": "M101",
+      "topic": "Algebra",
+      "subject": "Mathematics",
+      "title": "Algebra Basics Revision Notes",
+      "type": "notes",
+      "difficulty": "beginner",
+      "estimated_duration_minutes": 45,
+      "description": "Comprehensive revision notes covering algebraic expressions, variables, constants, and basic operations."
+    },
+    {
+      "material_id": "M102",
+      "topic": "Algebra",
+      "subject": "Mathematics",
+      "title": "Algebra Practice Problems Set",
+      "type": "practice",
+      "difficulty": "intermediate",
+      "estimated_duration_minutes": 60,
+      "description": "Curated set of 50 practice problems on algebraic simplification and substitution."
+    },
+    {
+      "material_id": "M103",
+      "topic": "Quadratic Equations",
+      "subject": "Mathematics",
+      "title": "Quadratic Equations Concept Video",
+      "type": "video",
+      "difficulty": "intermediate",
+      "estimated_duration_minutes": 30,
+      "description": "Step-by-step video explanation of quadratic equations using factorisation, completing the square, and the quadratic formula."
+    },
+    {
+      "material_id": "M104",
+      "topic": "Quadratic Equations",
+      "subject": "Mathematics",
+      "title": "Quadratic Equations Solved Examples",
+      "type": "notes",
+      "difficulty": "intermediate",
+      "estimated_duration_minutes": 40,
+      "description": "Worked examples and detailed solutions for CBSE-grade quadratic equation problems."
+    },
+    {
+      "material_id": "M105",
+      "topic": "Light - Reflection and Refraction",
+      "subject": "Science",
+      "title": "Ray Diagrams Explained",
+      "type": "video",
+      "difficulty": "intermediate",
+      "estimated_duration_minutes": 35,
+      "description": "Visual guide to drawing ray diagrams for mirrors and lenses, covering laws of reflection and refraction."
+    },
+    {
+      "material_id": "M106",
+      "topic": "Light - Reflection and Refraction",
+      "subject": "Science",
+      "title": "Optics Formula Sheet - CBSE Class 10",
+      "type": "notes",
+      "difficulty": "beginner",
+      "estimated_duration_minutes": 20,
+      "description": "Quick reference formula sheet for mirror formula, lens formula, magnification, and refractive index."
+    },
+    {
+      "material_id": "M107",
+      "topic": "Linear Equations",
+      "subject": "Mathematics",
+      "title": "Linear Equations in Two Variables - Summary",
+      "type": "notes",
+      "difficulty": "beginner",
+      "estimated_duration_minutes": 25,
+      "description": "Summary notes on solving systems of linear equations using substitution and elimination methods."
+    },
+    {
+      "material_id": "M108",
+      "topic": "Chemical Reactions",
+      "subject": "Science",
+      "title": "Types of Chemical Reactions - Cheat Sheet",
+      "type": "notes",
+      "difficulty": "beginner",
+      "estimated_duration_minutes": 20,
+      "description": "Concise cheat sheet covering combination, decomposition, displacement, and redox reactions with examples."
+    }
+  ]
+}

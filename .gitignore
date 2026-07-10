@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables (NEVER commit API keys)
+.env
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# FAISS index (rebuilt at startup)
+*.faiss
+*.index
+
+# Logs
+*.log
+logs/
+
+# Distribution
+*.tar.gz
+*.whl
