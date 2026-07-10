@@ -436,11 +436,58 @@ Day 2: Complete M102 (15 min remaining)
 ```
 
 ### "What should I study this week?"
-Returns a full 7-day plan with date, topic, material, and study minutes per day — prioritising topics covered by upcoming tests.
+📊 Your Situation — Arjun, here are your weak topics in priority order:
 
-### "I have a Maths test coming up. Help me prepare."
-Checks upcoming tests, identifies weak Maths topics (Algebra + Quadratic Equations), and returns targeted materials with a 2-day prep timeline.
+Algebra (Mathematics: 52%) — lowest score, foundational topic
+Quadratic Equations (Mathematics: 52%) — builds on Algebra
+Light - Reflection and Refraction (Science: 63%) You have no urgent tests right now, so we can focus on strengthening your foundational understanding.
+🎯 Recommendation — To make the most of your week, you should prioritise Algebra first. Here's why:
 
+It's currently your lowest-scoring topic in Mathematics (52%).
+Algebra is a foundational topic; mastering it will significantly help you with Quadratic Equations, your second weak topic.
+Since there are no urgent tests, this is the perfect time to build a strong base.
+📚 Study Resources — For Algebra, I recommend the following materials:
+
+Algebra Basics Revision Notes (M101) — Comprehensive revision notes covering algebraic expressions, variables, constants, and basic operations — 45 min
+Algebra Practice Problems Set (M102) — Curated set of 50 practice problems on algebraic simplification and substitution — 60 min
+⏰ Timeline — With 90 minutes of study time available per day, here's a plan for your week:
+
+Day 1:
+Algebra Basics Revision Notes (M101) — 45 min
+Start Algebra Practice Problems Set (M102) — 45 min
+Day 2:
+Complete Algebra Practice Problems Set (M102) — 15 min (remaining)
+Begin Quadratic Equations Concept Video (M103) — 30 min
+Start Quadratic Equations Solved Examples (M104) — 45 min
+Day 3:
+Complete Quadratic Equations Solved Examples (M104) — 40 min (remaining)
+Review any difficult Algebra or Quadratic Equation problems — 50 min
+Day 4:
+Light - Reflection and Refraction (find relevant materials) — 90 min
+Day 5:
+Light - Reflection and Refraction (find relevant materials) — 90 min
+Day 6 & 7:
+Review all topics covered this week and practice mixed problems — 90 min each day
+
+### "Which topic should I prioritize first?"
+📊 Your Situation — Arjun, here are your weak topics in priority order:
+
+Algebra (Mathematics: 52%) — lowest score, foundational topic
+Quadratic Equations (Mathematics: 52%) — builds on Algebra
+Light - Reflection and Refraction (Science: 63%) You have no urgent tests right now, so focusing on foundational improvement is key.
+🎯 Recommendation — Your #1 priority is Algebra. Here's why:
+
+It has the lowest score (52%) in Mathematics, making it a critical area for improvement.
+Algebra is a foundational topic for Quadratic Equations, your second weakest area. Mastering Algebra will significantly help you understand and improve in Quadratic Equations.
+Starting with Algebra will provide a strong base for other mathematical concepts.
+📚 Study Resources — For Algebra:
+
+Algebra Basics Revision Notes (M101) — Comprehensive revision notes covering algebraic expressions, variables, constants, and basic operations — 45 min
+Algebra Practice Problems Set (M102) — Curated set of 50 practice problems on algebraic simplification and substitution — 60 min
+⏰ Timeline — With your 90 minutes of study time per day:
+
+Day 1: Review Algebra Basics Revision Notes (M101) (45 min) and begin Algebra Practice Problems Set (M102) (45 min).
+Day 2: Complete the remaining Algebra Practice Problems Set (M102) (15 min) and then move on to reviewing Quadratic Equations.
 ---
 
 ## ⚙️ Configuration Reference
